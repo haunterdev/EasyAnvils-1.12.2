@@ -18,7 +18,7 @@ import org.spongepowered.asm.mixin.injection.Constant;
  *   2. Make the "Too Expensive!" label respect the configurable cost limit instead of the
  *      hardcoded 40 - so an unlimited (-1) or raised limit no longer paints the warning over a
  *      perfectly craftable result.
- * Formatting-code support is handled server-side (see AnvilCostHandler), so the field itself needs
+ * Formatting codes are converted in the container (see MixinContainerRepairName), so the field itself needs
  * no replacement here.
  */
 @Mixin(net.minecraft.client.gui.GuiRepair.class)

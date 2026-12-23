@@ -8,6 +8,7 @@
   "mixins": [
     "MixinBlockAnvil",
     "MixinContainerRepair",
+    "MixinContainerRepairName",
     "MixinContainerRepairResultSlot",
     "MixinNetHandlerPlayServer",
     "accessor.SlotAccessor"
